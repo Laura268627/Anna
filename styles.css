@@ -1,0 +1,365 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f9f9f9;
+  color: #0d0d0d;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Navbar */
+.bb-nav,
+nav.navbar {
+  background-color: #cdc49e;
+  border-bottom: 1px solid #cbd5e1;
+  position: relative;
+  z-index: 1030;
+}
+
+.bb-nav .navbar-brand,
+.bb-nav .nav-link,
+nav.navbar .navbar-brand,
+nav.navbar .nav-link {
+  color: #0f172a;
+  font-weight: 500;
+  opacity: 1;
+}
+
+.bb-nav .nav-link.active,
+.bb-nav .nav-link:hover,
+nav.navbar .nav-link.active,
+nav.navbar .nav-link:hover {
+  color: #b63f3f;
+  font-weight: 800;
+}
+
+.bb-lang-select {
+  min-width: 112px;
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  font-size: 0.85rem;
+}
+
+/* Section Separation */
+section {
+  position: relative;
+}
+
+section + section {
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
+  border-top: 2px solid #121518;
+}
+
+.bb-sec-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 5px solid #334155;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 22px;
+}
+
+.bb-sec-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+/* 3 Columns Grid (Coffee & Equipments) */
+.bb-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 991px) {
+  .bb-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px) {
+  .bb-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Homepage Grid / Cards Sizing Fix */
+.bb-home-grid,
+.bb-gallery,
+.hero-gallery,
+.featured-grid,
+body main .row,
+body section .row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.bb-home-grid > *,
+.bb-gallery > *,
+.hero-gallery > *,
+.featured-grid > *,
+body main .row > [class*="col"],
+body section .row > [class*="col"] {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.bb-home-grid img,
+.bb-gallery img,
+.hero-gallery img,
+.featured-grid img,
+body main .row img,
+body section .row img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+
+@media (max-width: 991px) {
+  .bb-home-grid,
+  .bb-gallery,
+  .hero-gallery,
+  .featured-grid,
+  body main .row,
+  body section .row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px) {
+  .bb-home-grid,
+  .bb-gallery,
+  .hero-gallery,
+  .featured-grid,
+  body main .row,
+  body section .row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Card */
+.bb-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.bb-card:hover {
+  transform: translateY(-4px);
+  border-color: #475569;
+}
+
+/* Image Wrapper + Top-Left % OFF Badge */
+.bb-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 215px;
+  background-color: #e2e8f0;
+  overflow: hidden;
+}
+
+.bb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bb-badge-top {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #4b5563;
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  letter-spacing: 0.3px;
+}
+
+.bb-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+
+.bb-stars {
+  color: #d97706;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.bb-stars span {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.bb-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 6px 0;
+}
+
+.bb-desc {
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: #475569;
+  margin: 0 0 14px 0;
+  flex: 1 1 auto;
+}
+
+/* Price */
+.bb-price-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.bb-new {
+  color: #b45309;
+  font-weight: 700;
+  font-size: 1.08rem;
+}
+
+.bb-old {
+  color: #94a3b8;
+  text-decoration: line-through;
+  font-size: 0.9rem;
+}
+
+/* Quantity & Add to Cart */
+.bb-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bb-qty {
+  display: inline-flex;
+  align-items: center;
+  background-color: #f8fafc;
+  border: 1px solid #060707;
+  border-radius: 6px;
+}
+
+.bb-qty button {
+  width: 30px;
+  height: 36px;
+  border: 0;
+  background: transparent;
+  color: #1e293b;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bb-qty span {
+  min-width: 28px;
+  text-align: center;
+  color: #1e293b;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.bb-add {
+  background-color: #4b5563;
+  color: #ffffff;
+  font-weight: 700;
+  border: 0;
+  height: 36px;
+}
+
+.bb-add:hover {
+  background-color: #1f2937;
+  color: #ffffff;
+}
+
+/* Footer & Drawer */
+.bb-footer,
+footer,
+.bb-drawer {
+  background-color: #cdc49e;
+  color: #475569;
+  border-top: 2px solid #0c2632;
+}
+
+.bb-footer h1,
+.bb-footer h2,
+.bb-footer h3,
+.bb-footer h4,
+.bb-footer h5,
+.bb-footer h6,
+footer h1,
+footer h2,
+footer h3,
+footer h4,
+footer h5,
+footer h6,
+.bb-footer .fw-bold,
+footer .fw-bold {
+  color: #0f172a;
+  font-weight: 700;
+  opacity: 1;
+  visibility: visible;
+}
+
+.bb-footer a,
+footer a {
+  color: #0d0f12;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 9px;
+  font-weight: 500;
+}
+
+.bb-footer a:hover,
+footer a:hover {
+  color: #2c1717;
+  text-decoration: underline;
+}
+.bb-footer .row,
+footer .row,
+.bb-footer .container > .row,
+footer .container > .row {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 24px !important;
+  align-items: start !important;
+}
+
+#heroCafeImg {
+  width: 200%;
+  height: 350px;
+  max-height: 350px;
+  object-fit: revert;
+  border-radius: 40px;
+}
