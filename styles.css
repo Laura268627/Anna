@@ -4,7 +4,7 @@
 
 body {
   margin: 0;
-  background-color: #f9f9f9;
+  background-color: #c9c3c3;
   color: #0d0d0d;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -12,7 +12,7 @@ body {
 /* Navbar */
 .bb-nav,
 nav.navbar {
-  background-color: #cdc49e;
+  background-color: #c9c3c3;
   border-bottom: 1px solid #cbd5e1;
   position: relative;
   z-index: 1030;
@@ -307,7 +307,7 @@ body section .row img {
 .bb-footer,
 footer,
 .bb-drawer {
-  background-color: #cdc49e;
+  background-color: #c9c3c3;
   color: #475569;
   border-top: 2px solid #0c2632;
 }
@@ -357,9 +357,16 @@ footer .container > .row {
 }
 
 #heroCafeImg {
-  width: 200%;
-  height: 350px;
+  width: 100%;
+  height: 450px;
   max-height: 350px;
-  object-fit: revert;
-  border-radius: 40px;
+  object-fit: none;
+  border-radius: 50px;
+}
+/* Keep Hero & Card note badges crisp on light/overlay backgrounds */
+.bb-hero-banner .badge.bg-light,
+.bb-card .badge.bg-light {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
 }
