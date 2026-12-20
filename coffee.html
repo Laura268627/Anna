@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Selection — Bean Boutique</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navbar with Languages -->
+  <nav class="navbar navbar-expand-lg navbar-dark bb-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Bean Boutique</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="coffee.html">Coffee Selection</a></li>
+          <li class="nav-item"><a class="nav-link" href="equipments.html">Equipments</a></li>
+          <li class="nav-item"><a class="nav-link" href="event.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="offer.html">Offers</a></li>
+          <li class="nav-item ms-lg-2">
+            <select class="form-select form-select-sm bb-lang-select" aria-label="Language selector">
+              <option value="en" selected>English</option>
+              <option value="my">မြန်မာ(Burmese)</option>
+            </select>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <button type="button" class="btn btn-warning btn-sm text-dark fw-bold" data-bs-toggle="offcanvas" data-bs-target="#cart">
+              Cart <span class="badge bg-dark text-warning ms-1" id="cartCount">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <!-- Section 1: Signature Coffee Drinks (6) -->
+    <section id="drinks" class="mb-5">
+      <div class="bb-sec-head">
+        <h2 class="bb-sec-title">Signature Coffee Drinks</h2>
+        <span class="small text-light-emphasis">Freshly pulled to order</span>
+      </div>
+      <div class="bb-grid">
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">18% OFF</span>
+            <img src="images/espresso.jpg" alt="Espresso" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.8 (14)</span></div>
+            <h3 class="bb-title">Espresso</h3>
+            <p class="bb-desc">Bold single-origin shot crowned with velvety golden crema and deep dark chocolate aroma.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">4,500 MMK</span>
+              <del class="bb-old">5,500 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('d1',-1)">-</button><span id="q-d1">1</span><button type="button" onclick="chg('d1',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('d1','Espresso',4500)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">17% OFF</span>
+            <img src="images/Americano.jpg" alt="Americano" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.6 (11)</span></div>
+            <h3 class="bb-title">Americano</h3>
+            <p class="bb-desc">Smooth double espresso softened with hot water for a crisp, clean, and energizing daily brew.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">5,000 MMK</span>
+              <del class="bb-old">6,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('d2',-1)">-</button><span id="q-d2">1</span><button type="button" onclick="chg('d2',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('d2','Americano',5000)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">17% OFF</span>
+            <img src="images/cappuccino.jpg" alt="Cappuccino" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.9 (19)</span></div>
+            <h3 class="bb-title">Cappuccino</h3>
+            <p class="bb-desc">Rich espresso balanced with steamed milk and a cloud of thick, silky micro-foam.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">6,200 MMK</span>
+              <del class="bb-old">7,500 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('d3',-1)">-</button><span id="q-d3">1</span><button type="button" onclick="chg('d3',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('d3','Cappuccino',6200)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">17% OFF</span>
+            <img src="images/Latte.jpg" alt="Caramel Velvet Latte" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.9 (18)</span></div>
+            <h3 class="bb-title">Caramel Velvet Latte</h3>
+            <p class="bb-desc">Silky steamed milk poured over smooth espresso and finished with golden caramel sweetness.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">15,000 MMK</span>
+              <del class="bb-old">18,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('d4',-1)">-</button><span id="q-d4">1</span><button type="button" onclick="chg('d4',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('d4','Caramel Velvet Latte',15000)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">20% OFF</span>
+            <img src="images/mocha.jpg" alt="Velvet Mocha Roast" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.8 (14)</span></div>
+            <h3 class="bb-title">Velvet Mocha Roast</h3>
+            <p class="bb-desc">Deep espresso blended seamlessly with rich dark chocolate and creamy steamed milk.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">16,000 MMK</span>
+              <del class="bb-old">20,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('d5',-1)">-</button><span id="q-d5">1</span><button type="button" onclick="chg('d5',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('d5','Velvet Mocha Roast',16000)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">17% OFF</span>
+            <img src="images/macchiato.jpg" alt="Caramel Macchiato" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.7 (12)</span></div>
+            <h3 class="bb-title">Caramel Macchiato</h3>
+            <p class="bb-desc">Vanilla-kissed steamed milk layered with bold espresso and drizzled with buttery caramel.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">12,500 MMK</span>
+              <del class="bb-old">15,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('d6',-1)">-</button><span id="q-d6">1</span><button type="button" onclick="chg('d6',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('d6','Caramel Macchiato',12500)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Premium Coffee Beans (6) -->
+    <section id="beans" class="mb-5">
+      <div class="bb-sec-head">
+        <h2 class="bb-sec-title">Premium Coffee Beans (250g)</h2>
+        <span class="small text-light-emphasis">Small-batch roasted</span>
+      </div>
+      <div class="bb-grid">
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">14% OFF</span>
+            <img src="images/bean-shan-jpg.webp" alt="Shan Highland Arabica" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.8 (16)</span></div>
+            <h3 class="bb-title">Shan Highland Arabica</h3>
+            <p class="bb-desc">Medium roast grown in Myanmar's Shan highlands with bright fruity and floral notes.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">15,500 MMK</span>
+              <del class="bb-old">18,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('b1',-1)">-</button><span id="q-b1">1</span><button type="button" onclick="chg('b1',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('b1','Shan Highland Arabica',15500)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">20% OFF</span>
+            <img src="images/bean-ethiopia.jpg" alt="Ethiopian Yirgacheffe" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.5 (22)</span></div>
+            <h3 class="bb-title">Ethiopian Yirgacheffe</h3>
+            <p class="bb-desc">Light roast bursting with floral jasmine, zesty citrus, and delicate bergamot tea notes.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">9,600 MMK</span>
+              <del class="bb-old">12,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('b2',-1)">-</button><span id="q-b2">1</span><button type="button" onclick="chg('b2',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('b2','Ethiopian Yirgacheffe',9600)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">10% OFF</span>
+            <img src="images/bean-colombia.jpg" alt="Colombian Supremo" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.7 (13)</span></div>
+            <h3 class="bb-title">Colombian Supremo</h3>
+            <p class="bb-desc">Balanced medium roast offering smooth caramel sweetness and a toasted almond finish.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">26,000 MMK</span>
+              <del class="bb-old">29,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('b3',-1)">-</button><span id="q-b3">1</span><button type="button" onclick="chg('b3',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('b3','Colombian Supremo',26000)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">12% OFF</span>
+            <img src="images/bean-brazil.jpg" alt="Brazil Santos" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.6 (9)</span></div>
+            <h3 class="bb-title">Brazil Santos</h3>
+            <p class="bb-desc">Low-acidity, velvety roast featuring rich dark chocolate and warm hazelnut flavors.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">23,000 MMK</span>
+              <del class="bb-old">26,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('b4',-1)">-</button><span id="q-b4">1</span><button type="button" onclick="chg('b4',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('b4','Brazil Santos',23000)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">12% OFF</span>
+            <img src="images/bean-espresso.jpg" alt="Italian Espresso Blend" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.8 (15)</span></div>
+            <h3 class="bb-title">Italian Espresso Blend</h3>
+            <p class="bb-desc">Full-bodied dark roast crafted for thick, syrupy crema and bold milk-based drinks.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">22,000 MMK</span>
+              <del class="bb-old">25,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('b5',-1)">-</button><span id="q-b5">1</span><button type="button" onclick="chg('b5',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('b5','Italian Espresso Blend',22000)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">9% OFF</span>
+            <img src="images/bean-decaf.jpg" alt="Decaf House Blend" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★☆ <span>4.5 (7)</span></div>
+            <h3 class="bb-title">Decaf House Blend</h3>
+            <p class="bb-desc">All the comforting aroma and flavor without the caffeine—ideal for evening sipping.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">24,500 MMK</span>
+              <del class="bb-old">27,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('b6',-1)">-</button><span id="q-b6">1</span><button type="button" onclick="chg('b6',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('b6','Decaf House Blend',24500)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Coffee Mugs & Cups (6) -->
+    <section id="cups" class="mb-5">
+      <div class="bb-sec-head">
+        <h2 class="bb-sec-title">Coffee Mugs &amp; Cups</h2>
+        <span class="small text-light-emphasis">Drink in style</span>
+      </div>
+      <div class="bb-grid">
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">14% OFF</span>
+            <img src="images/mug-ceramic.jpg" alt="Classic Ceramic Mug" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.7 (10)</span></div>
+            <h3 class="bb-title">Classic Ceramic Mug</h3>
+            <p class="bb-desc">Minimalist matte stoneware mug with an ergonomic handle built for everyday comfort.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">12,000 MMK</span>
+              <del class="bb-old">14,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('c1',-1)">-</button><span id="q-c1">1</span><button type="button" onclick="chg('c1',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('c1','Classic Ceramic Mug',12000)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">14% OFF</span>
+            <img src="images/mug-ceramic.jpg" alt="Double-Wall Glass Cup" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.8 (17)</span></div>
+            <h3 class="bb-title">Double-Wall Glass Cup</h3>
+            <p class="bb-desc">Heat-resistant clear insulated glass that keeps your coffee hot and hands cool.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">18,000 MMK</span>
+              <del class="bb-old">21,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('c2',-1)">-</button><span id="q-c2">1</span><button type="button" onclick="chg('c2',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('c2','Double-Wall Glass Cup',18000)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">14% OFF</span>
+            <img src="images/mug-travel.jpg" alt="Insulated Travel Tumbler" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.9 (24)</span></div>
+            <h3 class="bb-title">Insulated Travel Tumbler</h3>
+            <p class="bb-desc">Leak-proof stainless steel tumbler designed to keep drinks hot or iced on the go.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">25,000 MMK</span>
+              <del class="bb-old">29,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('c3',-1)">-</button><span id="q-c3">1</span><button type="button" onclick="chg('c3',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('c3','Insulated Travel Tumbler',25000)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">12% OFF</span>
+            <img src="images/mug-espresso.jpg" alt="Espresso Cup & Saucer" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.6 (8)</span></div>
+            <h3 class="bb-title">Espresso Cup &amp; Saucer</h3>
+            <p class="bb-desc">Thick porcelain demitasse cup crafted to lock in heat, crema, and rich aroma.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">14,000 MMK</span>
+              <del class="bb-old">16,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('c4',-1)">-</button><span id="q-c4">1</span><button type="button" onclick="chg('c4',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('c4','Espresso Cup & Saucer',14000)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">13% OFF</span>
+            <img src="images/mug-cappuccino.jpg" alt="Artisan Cappuccino Cup" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.8 (12)</span></div>
+            <h3 class="bb-title">Artisan Cappuccino Cup</h3>
+            <p class="bb-desc">Wide-rim ceramic cup shaped specifically for pouring silky latte art at home.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">16,500 MMK</span>
+              <del class="bb-old">19,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('c5',-1)">-</button><span id="q-c5">1</span><button type="button" onclick="chg('c5',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('c5','Artisan Cappuccino Cup',16500)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">14% OFF</span>
+            <img src="images/mug-signature.jpg" alt="Signature Logo Mug" class="bb-img">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.9 (20)</span></div>
+            <h3 class="bb-title">Signature Logo Mug</h3>
+            <p class="bb-desc">Official Bean Boutique branded stoneware mug finished in a timeless glaze.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">15,500 MMK</span>
+              <del class="bb-old">18,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty"><button type="button" onclick="chg('c6',-1)">-</button><span id="q-c6">1</span><button type="button" onclick="chg('c6',1)">+</button></div>
+              <button type="button" class="btn bb-add flex-grow-1" onclick="addCart('c6','Signature Logo Mug',15500)">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart Offcanvas -->
+  <div class="offcanvas offcanvas-end bb-drawer" tabindex="-1" id="cart">
+    <div class="offcanvas-header border-bottom border-secondary-subtle">
+      <h5 class="offcanvas-title">Shopping Cart</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItems" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top border-secondary-subtle pt-3 mt-3">
+        <div class="d-flex justify-content-between mb-2">
+          <span>Total</span>
+          <strong class="text-warning" id="cartTotal">0 MMK</strong>
+        </div>
+        <button type="button" class="btn btn-warning w-100 fw-bold text-dark" id="checkoutBtn">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bb-footer border-top pt-5 pb-4 mt-5">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary-subtle">
+        <div class="col-md-4">
+          <h5 class="text-light fw-bold">Bean Boutique</h5>
+          <p class="small text-light-emphasis mb-0">Small-batch specialty roastery crafting rich daily brews and modern coffee rituals in Yangon.</p>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-light fw-bold">Quick Navigation</h6>
+          <div class="d-flex flex-column small">
+            <a href="coffee.html">Coffee Selection</a>
+            <a href="equipment.html">Equipments</a>
+            <a href="event.html">Events</a>
+            <a href="offer.html">Offers</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-light fw-bold">Get In Touch</h6>
+          <p class="small text-light-emphasis mb-1">No. 48, Inya Myaing, Yangon</p>
+          <p class="small text-light-emphasis mb-1">+95 9 450 882 190</p>
+          <p class="small text-light-emphasis mb-0">hello.beanboutique@gmail.com</p>
+        </div>
+      </div>
+      <div class="d-flex flex-column flex-sm-row justify-content-between small text-light-emphasis pt-3">
+        <span>&copy; 2026 Bean Boutique Co., Ltd. All rights reserved.</span>
+        <span>Roasted fresh daily &bull; Yangon, Myanmar</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="selection.js"></script>
+</body>
+</html>

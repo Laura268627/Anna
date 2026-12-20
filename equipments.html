@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brewing Equipment — Bean Boutique</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bb-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Bean Boutique</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="coffee.html">Coffee Selection</a></li>
+          <li class="nav-item"><a class="nav-link active" href="equipments.html">Equipments</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+          <li class="nav-item ms-lg-2">
+            <select class="form-select form-select-sm bb-lang-select" aria-label="Language selector">
+              <option value="en" selected>English</option>
+              <option value="my">မြန်မာ(Burmese)</option>
+            </select>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <button class="btn btn-warning btn-sm fw-bold text-dark" type="button" data-bs-toggle="offcanvas" data-bs-target="#cart">
+              Cart <span class="badge bg-dark text-warning ms-1" id="cartCount">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="container my-5 text-center bb-header">
+    <h1 class="fw-bold bb-page-title">Brewing Equipment &amp; Barista Gear</h1>
+    <p class="mb-0 bb-subtitle">Precision tools crafted for home brewers and specialty coffee lovers.</p>
+  </header>
+
+  <main class="container mb-5">
+
+    <!-- Section 1: Espresso & Brewing Machines -->
+    <section id="machines" class="mb-5">
+      <div class="bb-sec-head">
+        <h2 class="bb-sec-title">Espresso &amp; Brewing Machines</h2>
+        <span class="small bb-meta">6 items</span>
+      </div>
+      <div class="bb-grid">
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">15% OFF</span>
+            <img src="images/equip-machine-1.jpg" class="bb-img" alt="Compact Espresso Machine">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.9 (24)</span></div>
+            <h3 class="bb-title">Compact Espresso Machine</h3>
+            <p class="bb-desc">15-bar pump espresso maker with stainless steam wand for café-grade lattes at home.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">380,000 MMK</span>
+              <del class="bb-old">445,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Compact Espresso Machine" data-price="380000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">12% OFF</span>
+            <img src="images/equip-machine-2.jpg" class="bb-img" alt="Ceramic V60 Pour-Over Dripper">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.8 (19)</span></div>
+            <h3 class="bb-title">Ceramic V60 Dripper</h3>
+            <p class="bb-desc">Heat-retaining ribbed ceramic cone designed for clean, balanced pour-over extraction.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">32,000 MMK</span>
+              <del class="bb-old">36,500 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Ceramic V60 Dripper" data-price="32000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">10% OFF</span>
+            <img src="images/equip-machine-3.jpg" class="bb-img" alt="Classic French Press">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★☆ <span>4.7 (15)</span></div>
+            <h3 class="bb-title">Classic French Press</h3>
+            <p class="bb-desc">Borosilicate glass carafe with dual-layer stainless mesh filter for full-bodied brews.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">45,000 MMK</span>
+              <del class="bb-old">50,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Classic French Press" data-price="45000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">14% OFF</span>
+            <img src="images/equip-machine-4.jpg" class="bb-img" alt="Stovetop Moka Pot">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.8 (21)</span></div>
+            <h3 class="bb-title">Stovetop Moka Pot</h3>
+            <p class="bb-desc">Traditional Italian aluminum brewer delivering rich, concentrated espresso on any stove.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">52,000 MMK</span>
+              <del class="bb-old">60,500 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Stovetop Moka Pot" data-price="52000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">16% OFF</span>
+            <img src="images/equip-machine-5.jpg" class="bb-img" alt="Cold Brew Glass Carafe">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★☆ <span>4.7 (12)</span></div>
+            <h3 class="bb-title">Cold Brew Glass Carafe</h3>
+            <p class="bb-desc">1-liter airtight glass steep maker with fine steel mesh core for smooth overnight cold brew.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">38,000 MMK</span>
+              <del class="bb-old">45,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Cold Brew Glass Carafe" data-price="38000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">18% OFF</span>
+            <img src="images/equip-machine-6.jpg" class="bb-img" alt="Capsule Pod Coffee Machine">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.8 (17)</span></div>
+            <h3 class="bb-title">Capsule Pod Maker</h3>
+            <p class="bb-desc">Fast-heating single-serve pod machine built for busy mornings with one-touch brewing.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">215,000 MMK</span>
+              <del class="bb-old">262,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Capsule Pod Maker" data-price="215000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    
+
+    <!-- Section 3: Barista Tools & Care -->
+    <section id="tools" class="mb-5">
+      <div class="bb-sec-head">
+        <h2 class="bb-sec-title">Barista Tools &amp; Care</h2>
+        <span class="small bb-meta">6 items</span>
+      </div>
+      <div class="bb-grid">
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">15% OFF</span>
+            <img src="images/equip-tool-1.jpg" class="bb-img" alt="Calibrated Espresso Tamper">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.9 (20)</span></div>
+            <h3 class="bb-title">Calibrated Tamper</h3>
+            <p class="bb-desc">58mm heavy stainless steel tamper with ergonomic walnut handle for even puck pressure.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">34,000 MMK</span>
+              <del class="bb-old">40,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Calibrated Tamper" data-price="34000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">12% OFF</span>
+            <img src="images/equip-tool-2.jpg" class="bb-img" alt="Stainless Steel Milk Pitcher">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★☆ <span>4.7 (13)</span></div>
+            <h3 class="bb-title">Milk Frothing Pitcher</h3>
+            <p class="bb-desc">350ml food-grade stainless pitcher with sharp spout tailored for pouring crisp latte art.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">22,000 MMK</span>
+              <del class="bb-old">25,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Milk Frothing Pitcher" data-price="22000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">10% OFF</span>
+            <img src="images/equip-tool-3.jpg" class="bb-img" alt="Espresso Knock Box">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.8 (15)</span></div>
+            <h3 class="bb-title">Espresso Knock Box</h3>
+            <p class="bb-desc">Non-slip countertop knock box with shock-absorbing rubber bar for clean puck disposal.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">27,000 MMK</span>
+              <del class="bb-old">30,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Espresso Knock Box" data-price="27000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">14% OFF</span>
+            <img src="images/equip-tool-4.jpg" class="bb-img" alt="Coffee Distributor Tool">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★☆ <span>4.7 (10)</span></div>
+            <h3 class="bb-title">Coffee Distributor Tool</h3>
+            <p class="bb-desc">Adjustable depth 58mm leveling tool that eliminates channeling before tamping.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">30,000 MMK</span>
+              <del class="bb-old">35,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Coffee Distributor Tool" data-price="30000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">20% OFF</span>
+            <img src="images/equip-tool-5.jpg" class="bb-img" alt="Unbleached Paper Filter Pack">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.9 (25)</span></div>
+            <h3 class="bb-title">Paper Filter Pack</h3>
+            <p class="bb-desc">Pack of 100 unbleached natural cone filters compatible with standard V60 drippers.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">8,000 MMK</span>
+              <del class="bb-old">10,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Paper Filter Pack" data-price="8000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bb-card">
+          <div class="bb-img-wrap">
+            <span class="bb-badge-top">15% OFF</span>
+            <img src="images/equip-tool-6.jpg" class="bb-img" alt="Espresso Cleaning Brush Kit">
+          </div>
+          <div class="bb-body">
+            <div class="bb-stars">★★★★★ <span>4.8 (14)</span></div>
+            <h3 class="bb-title">Cleaning Brush Kit</h3>
+            <p class="bb-desc">3-piece group head, grinder, and steam wand bristle brushes to keep gear spotless.</p>
+            <div class="bb-price-row">
+              <span class="bb-new">17,000 MMK</span>
+              <del class="bb-old">20,000 MMK</del>
+            </div>
+            <div class="bb-actions">
+              <div class="bb-qty">
+                <button type="button" class="qty-minus">-</button>
+                <span class="qty-val">1</span>
+                <button type="button" class="qty-plus">+</button>
+              </div>
+              <button type="button" class="btn bb-add flex-grow-1" data-name="Cleaning Brush Kit" data-price="17000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Cart Offcanvas -->
+  <div class="offcanvas offcanvas-end bb-drawer" tabindex="-1" id="cart">
+    <div class="offcanvas-header border-bottom border-secondary-subtle">
+      <h5 class="offcanvas-title">Shopping Cart</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItems" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top border-secondary-subtle pt-3 mt-3">
+        <div class="d-flex justify-content-between mb-2">
+          <span>Total</span>
+          <strong class="text-warning" id="cartTotal">0 MMK</strong>
+        </div>
+        <button type="button" class="btn btn-warning w-100 fw-bold text-dark" id="checkoutBtn">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bb-footer border-top pt-5 pb-4 mt-5">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary-subtle">
+        <div class="col-md-4">
+          <h5 class="text-light fw-bold">Bean Boutique</h5>
+          <p class="small text-light-emphasis mb-0">Small-batch specialty roastery crafting rich daily brews and modern coffee rituals in Yangon.</p>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-light fw-bold">Quick Navigation</h6>
+          <div class="d-flex flex-column small">
+            <a href="coffee.html">Coffee Selection</a>
+            <a href="equipment.html">Equipments</a>
+            <a href="event.html">Events</a>
+            <a href="offer.html">Offers</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-light fw-bold">Get In Touch</h6>
+          <p class="small text-light-emphasis mb-1">No. 48, Inya Myaing, Yangon</p>
+          <p class="small text-light-emphasis mb-1">+95 9 450 882 190</p>
+          <p class="small text-light-emphasis mb-0">hello.beanboutique@gmail.com</p>
+        </div>
+      </div>
+      <div class="d-flex flex-column flex-sm-row justify-content-between small text-light-emphasis pt-3">
+        <span>&copy; 2026 Bean Boutique Co., Ltd. All rights reserved.</span>
+        <span>Roasted fresh daily &bull; Yangon, Myanmar</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="selection.js"></script>
+</body>
+</html>
