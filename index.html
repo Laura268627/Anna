@@ -6,23 +6,23 @@
   <title>Bean Boutique - Home</title>
   <link rel="stylesheet" href="css/bootstrap.min.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body class="page-bg">
+<body>
 
   <!-- Navbar -->
-  <nav class="top-nav sticky-top py-2">
-    <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
-      <a class="navbar-brand fw-bold gold-text m-0" href="index.html">
+  <nav class="navbar navbar-expand bb-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
         <i class="fa-solid fa-mug-hot me-1"></i> BEAN BOUTIQUE
       </a>
 
-      <ul class="nav align-items-center flex-wrap gap-1 gap-md-2 m-0">
-        <li class="nav-item"><a class="nav-link active py-1 px-2" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link py-1 px-2" href="coffee.html">Coffee Selection</a></li>
-        <li class="nav-item"><a class="nav-link py-1 px-2" href="equipments.html">Equipments</a></li>
-        <li class="nav-item"><a class="nav-link py-1 px-2" href="events.html">Events</a></li>
-        <li class="nav-item"><a class="nav-link py-1 px-2" href="offers.html">Offers</a></li>
+      <ul class="navbar-nav ms-auto align-items-center gap-2 flex-wrap">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="coffee.html">Coffee Selection</a></li>
+        <li class="nav-item"><a class="nav-link" href="equipments.html">Equipments</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
         <li class="nav-item ms-1">
           <div class="gtranslate_wrapper"></div>
         </li>
@@ -30,164 +30,168 @@
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section class="hero-box py-4">
-    <div class="container">
-      <div class="row align-items-center g-4">
-        <div class="col-lg-6">
-          <span class="hero-kicker mb-2 d-inline-block">
-            100% ETHICALLY SOURCED • MICRO-LOT SPECIALTY COFFEE
-          </span>
-          <h1 class="hero-heading fw-bold mb-2">Crafting Your Everyday Coffee Ritual</h1>
-          <p class="muted-text small mb-3">
-            Ethically sourced, micro-lot specialty coffees roasted fresh daily. Experience flavor notes that tell a story.
-          </p>
-          <div class="d-flex gap-2 flex-wrap">
-            <a href="coffee.html" class="btn orange-btn btn-sm px-3 py-2 fw-bold">Explore Our Collection →</a>
-            <a href="subscription.html" class="btn gold-btn btn-sm px-3 py-2 fw-bold">Claim 20% Discount</a>
-          </div>
-        </div>
+  <!-- Full-Width Hero Banner -->
+  <section class="bb-hero-banner">
+    <img id="heroCafeImg" src="images/hero-cafe.jpg" alt="Bean Boutique Roastery" class="bb-hero-img" />
+    <div class="bb-hero-overlay"></div>
 
-        <div class="col-lg-6">
-          <div class="hero-photo-wrap position-relative">
-            <img id="heroCafeImg" src="hero-cafe.jpg" alt="Single Origin Ethiopian Yirgacheffe Hand-Roasted"> 
-            <div class="hero-tags">
-              <span>Single Origin</span>
-              <span>Ethiopian Yirgacheffe</span>
-              <span>Hand-Roasted</span>
-            </div>
-          </div>
+    <div class="container bb-hero-inner py-5">
+      <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+        <span class="small fw-semibold text-uppercase px-3 py-1 rounded-pill bb-hero-kicker">
+          100% Ethically Sourced • Micro-Lot Specialty Coffee
+        </span>
+      </div>
+
+      <div class="bb-hero-content my-4">
+        <h1 class="display-4 fw-bold text-white mb-3">Crafting Your Everyday Coffee Ritual</h1>
+        <p class="text-light mb-4 bb-hero-desc">
+          Ethically sourced, micro-lot specialty coffees roasted fresh daily. Experience flavor notes that tell a story.
+        </p>
+        <div class="d-flex gap-2 flex-wrap">
+          <a href="coffee.html" class="btn bb-add px-4 py-2">Explore Our Collection →</a>
+          <a href="offers.html" class="btn btn-warning fw-bold text-dark px-4 py-2">Claim 20% Discount</a>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 pt-3 bb-hero-footer">
+        <div class="small fw-semibold text-light bb-hero-strip">
+          ✦ ROASTED TO ORDER • SINGLE-ORIGIN ROOTS • MODERN RITUALS ✦
+        </div>
+        <div class="d-flex gap-2 flex-wrap">
+          <span class="badge bg-light text-dark fw-semibold">Single Origin</span>
+          <span class="badge bg-light text-dark fw-semibold">Ethiopian Yirgacheffe</span>
+          <span class="badge bg-light text-dark fw-semibold">Hand-Roasted</span>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- Feature Strip -->
-  <div class="coffee-strip text-center py-2">
-    ✦ CRAFTED WITH PASSION • SMALL-BATCH ROASTED • FROM FARM TO CUP ✦
-  </div>
 
   <!-- Featured Coffees -->
   <section class="container py-4">
-    <small class="gold-text fw-bold">SIGNATURE ROASTS</small>
-    <h2 class="fw-bold text-white mb-3">Featured Coffees</h2>
-
-    <div class="row g-3">
-      <!-- 1st Coffee -->
-      <div class="col-md-4">
-        <div class="roast-card h-100">
-          <div class="position-relative">
-            <span class="off-tag">20%<br />OFF</span>
-            <img src="Latte.jpg" alt="Ethiopian Yirgacheffe" class="roast-img" />
-          </div>
-          <div class="p-3">
-            <h6 class="fw-bold text-white mb-2">Ethiopian Yirgacheffe • Light Roast</h6>
-            <div class="d-flex gap-1 flex-wrap mb-2">
-              <span class="note-tag">Floral</span>
-              <span class="note-tag">Citrus</span>
-              <span class="note-tag">Bergamot</span>
-            </div>
-            <div class="small gold-text mb-2">★★★★★ <span class="muted-text">4.5 ratings</span></div>
-            <div class="d-flex justify-content-between align-items-center pt-2 border-top roast-border">
-              <div>
-                <small class="text-decoration-line-through muted-text me-1">12,000 MMK</small>
-                <span class="fw-bold gold-text">9,600 MMK</span>
-              </div>
-              <a href="cart.html" class="btn gold-btn btn-sm px-2 py-1 fw-bold">Add to Cart</a>
-            </div>
-          </div>
-        </div>
+    <div class="bb-sec-head">
+      <div>
+        <small class="fw-bold d-block bb-kicker-accent">SIGNATURE ROASTS</small>
+        <h2 class="bb-sec-title">Featured Coffees</h2>
       </div>
+      <a href="coffee.html" class="small fw-semibold text-decoration-none bb-view-all">View All →</a>
+    </div>
+
+    <div class="bb-grid">
+      <!-- 1st Coffee -->
+      <article class="bb-card">
+        <div class="bb-img-wrap">
+          <span class="bb-badge-top">20% OFF</span>
+          <img src="images/Latte.jpg" alt="Ethiopian Yirgacheffe" class="bb-img" />
+        </div>
+        <div class="bb-body">
+          <div class="bb-stars">★★★★★ <span>4.5 ratings</span></div>
+          <h3 class="bb-title">Ethiopian Yirgacheffe • Light Roast</h3>
+          <div class="d-flex gap-1 flex-wrap mb-2">
+            <span class="badge bg-light text-dark border">Floral</span>
+            <span class="badge bg-light text-dark border">Citrus</span>
+            <span class="badge bg-light text-dark border">Bergamot</span>
+          </div>
+          <p class="bb-desc">Bright floral aroma with crisp bergamot and citrus finish.</p>
+          <div class="bb-price-row">
+            <span class="bb-new">9,600 MMK</span>
+            <del class="bb-old">12,000 MMK</del>
+          </div>
+          <a href="coffee.html" class="btn bb-add w-100 d-flex align-items-center justify-content-center">Order Coffee</a>
+        </div>
+      </article>
 
       <!-- 2nd Coffee -->
-      <div class="col-md-4">
-        <div class="roast-card h-100">
-          <div class="position-relative">
-            <span class="off-tag">20%<br />OFF</span>
-            <img src="espresso.jpg" alt="Sumatran Dark Roast" class="roast-img" />
-          </div>
-          <div class="p-3">
-            <h6 class="fw-bold text-white mb-2">Sumatran Dark Roast • Full Body</h6>
-            <div class="d-flex gap-1 flex-wrap mb-2">
-              <span class="note-tag">Spiced</span>
-              <span class="note-tag">Dark Chocolate</span>
-              <span class="note-tag">Earthy</span>
-            </div>
-            <div class="small gold-text mb-2">★★★★☆ <span class="muted-text">4.0 ratings</span></div>
-            <div class="d-flex justify-content-between align-items-center pt-2 border-top roast-border">
-              <div>
-                <small class="text-decoration-line-through muted-text me-1">10,000 MMK</small>
-                <span class="fw-bold gold-text">8,000 MMK</span>
-              </div>
-              <a href="cart.html" class="btn gold-btn btn-sm px-2 py-1 fw-bold">Add to Cart</a>
-            </div>
-          </div>
+      <article class="bb-card">
+        <div class="bb-img-wrap">
+          <span class="bb-badge-top">20% OFF</span>
+          <img src="images/espresso.jpg" alt="Sumatran Dark Roast" class="bb-img" />
         </div>
-      </div>
+        <div class="bb-body">
+          <div class="bb-stars">★★★★☆ <span>4.0 ratings</span></div>
+          <h3 class="bb-title">Sumatran Dark Roast • Full Body</h3>
+          <div class="d-flex gap-1 flex-wrap mb-2">
+            <span class="badge bg-light text-dark border">Spiced</span>
+            <span class="badge bg-light text-dark border">Dark Chocolate</span>
+            <span class="badge bg-light text-dark border">Earthy</span>
+          </div>
+          <p class="bb-desc">Rich cocoa depth with warm spice and low acidity.</p>
+          <div class="bb-price-row">
+            <span class="bb-new">8,000 MMK</span>
+            <del class="bb-old">10,000 MMK</del>
+          </div>
+          <a href="coffee.html" class="btn bb-add w-100 d-flex align-items-center justify-content-center">Order Coffee</a>
+        </div>
+      </article>
 
       <!-- 3rd Coffee -->
-      <div class="col-md-4">
-        <div class="roast-card h-100">
-          <div class="position-relative">
-            <span class="off-tag">20%<br />OFF</span>
-            <img src="cappuccino.jpg" alt="Guatemalan Antigua" class="roast-img" />
-          </div>
-          <div class="p-3">
-            <h6 class="fw-bold text-white mb-2">Guatemalan Antigua • Medium Roast</h6>
-            <div class="d-flex gap-1 flex-wrap mb-2">
-              <span class="note-tag">Warm Morning</span>
-              <span class="note-tag">Caramel</span>
-              <span class="note-tag">Balanced</span>
-            </div>
-            <div class="small gold-text mb-2">★★★★☆ <span class="muted-text">4.0 ratings</span></div>
-            <div class="d-flex justify-content-between align-items-center pt-2 border-top roast-border">
-              <div>
-                <small class="text-decoration-line-through muted-text me-1">11,000 MMK</small>
-                <span class="fw-bold gold-text">8,800 MMK</span>
-              </div>
-              <a href="cart.html" class="btn gold-btn btn-sm px-2 py-1 fw-bold">Add to Cart</a>
-            </div>
-          </div>
+      <article class="bb-card">
+        <div class="bb-img-wrap">
+          <span class="bb-badge-top">20% OFF</span>
+          <img src="images/cappuccino.jpg" alt="Guatemalan Antigua" class="bb-img" />
         </div>
-      </div>
+        <div class="bb-body">
+          <div class="bb-stars">★★★★☆ <span>4.0 ratings</span></div>
+          <h3 class="bb-title">Guatemalan Antigua • Medium Roast</h3>
+          <div class="d-flex gap-1 flex-wrap mb-2">
+            <span class="badge bg-light text-dark border">Warm Morning</span>
+            <span class="badge bg-light text-dark border">Caramel</span>
+            <span class="badge bg-light text-dark border">Balanced</span>
+          </div>
+          <p class="bb-desc">Smooth caramel sweetness balanced for everyday brewing.</p>
+          <div class="bb-price-row">
+            <span class="bb-new">8,800 MMK</span>
+            <del class="bb-old">11,000 MMK</del>
+          </div>
+          <a href="coffee.html" class="btn bb-add w-100 d-flex align-items-center justify-content-center">Order Coffee</a>
+        </div>
+      </article>
     </div>
   </section>
 
-  <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d85880.95824279603!2d96.06871740047778!3d16.834768215496748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c194ac7fb426a5%3A0x935fe8c2a6cf988f!2sInya%20Myaing%20Rd%2C%20Yangon!5e0!3m2!1sen!2smm!4v1797324262049!5m2!1sen!2smm" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">"
-                    class="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                    title="Bean Boutique Location Map">
-                </iframe>
+  <!-- Location Map -->
+  <section class="container py-4">
+    <div class="bg-white border rounded-4 overflow-hidden shadow-sm">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d85880.95824279603!2d96.06871740047778!3d16.834768215496748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c194ac7fb426a5%3A0x935fe8c2a6cf988f!2sInya%20Myaing%20Rd%2C%20Yangon!5e0!3m2!1sen!2smm!4v1797324262049!5m2!1sen!2smm"
+        class="w-100 d-block border-0"
+        height="340"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Bean Boutique Location Map">
+      </iframe>
+    </div>
+  </section>
 
   <!-- Footer -->
-  <footer class="bottom-footer pt-4 pb-3">
+  <footer class="bb-footer pt-5 pb-4 mt-5">
     <div class="container">
-      <div class="row gy-3">
+      <div class="row g-4 pb-4 border-bottom">
         <div class="col-md-4">
-          <h5 class="fw-bold text-white mb-2">Bean Boutique</h5>
-          <p class="small muted-text mb-2">
+          <h5 class="fw-bold mb-2">Bean Boutique</h5>
+          <p class="small text-muted mb-2">
             Small-batch specialty roastery crafting rich daily brews and modern coffee rituals in Yangon.
           </p>
-          <div class="d-flex gap-3 fs-5 muted-text">
-            <a href="" class="muted-text"><i class="fa-brands fa-facebook"></i></a>
-            <a href="" class="muted-text"><i class="fa-brands fa-instagram"></i></a>
-            <a href="" class="muted-text"><i class="fa-brands fa-youtube"></i></a>
+          <div class="d-flex gap-3 fs-5">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
           </div>
         </div>
 
         <div class="col-md-4">
-          <h6 class="fw-bold text-white mb-2">Quick Navigation</h6>
-          <div class="d-flex flex-column gap-1 small">
-            <a href="coffee.html" class="muted-text text-decoration-none">Coffee Selection</a>
-            <a href="equipments.html" class="muted-text text-decoration-none">Equipments</a>
-            <a href="events.html" class="muted-text text-decoration-none">Events</a>
-            <a href="offers.html" class="muted-text text-decoration-none">Offers</a>
+          <h6 class="fw-bold mb-2">Quick Navigation</h6>
+          <div class="d-flex flex-column small">
+            <a href="coffee.html">Coffee Selection</a>
+            <a href="equipments.html">Equipments</a>
+            <a href="events.html">Events</a>
+            <a href="offers.html">Offers</a>
           </div>
         </div>
 
         <div class="col-md-4">
-          <h6 class="fw-bold text-white mb-2">Get In Touch</h6>
-          <div class="small muted-text d-flex flex-column gap-1">
+          <h6 class="fw-bold mb-2">Get In Touch</h6>
+          <div class="small text-muted d-flex flex-column gap-1">
             <span><i class="fa-solid fa-location-dot me-1"></i>No. 48 Bo Yar Nyunt St, Botahtaung, Yangon.</span>
             <span><i class="fa-solid fa-phone me-1"></i>+95 9 450 882 190</span>
             <span><i class="fa-solid fa-envelope me-1"></i>hello.beanboutique@gmail.com</span>
@@ -195,15 +199,14 @@
         </div>
       </div>
 
-      <hr class="footer-line my-3" />
-      <div class="d-flex justify-content-between flex-wrap small muted-text">
+      <div class="d-flex justify-content-between flex-wrap small text-muted pt-3">
         <span>© 2026 Bean Boutique Co., Ltd. All rights reserved.</span>
         <span>Roasted fresh daily • Yangon.</span>
       </div>
     </div>
   </footer>
 
-  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
   <script>
     window.gtranslateSettings = {
       default_language: "en",

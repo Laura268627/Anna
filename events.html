@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Events &amp; Workshops — Bean Boutique</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
@@ -29,11 +29,6 @@
               <option value="my">မြန်မာ(Burmese)</option>
             </select>
           </li>
-          <li class="nav-item ms-lg-2">
-            <button class="btn btn-warning btn-sm fw-bold text-dark" type="button" data-bs-toggle="offcanvas" data-bs-target="#cart">
-              Cart <span class="badge bg-dark text-warning ms-1" id="cartCount">0</span>
-            </button>
-          </li>
         </ul>
       </div>
     </div>
@@ -51,79 +46,52 @@
     <section id="workshops" class="mb-5">
       <div class="bb-sec-head">
         <h2 class="bb-sec-title">Upcoming Workshops &amp; Sessions</h2>
-        <span class="small bb-meta">3 items</span>
+        <span class="small bb-meta">3 events</span>
       </div>
       <div class="bb-grid">
 
         <article class="bb-card">
           <div class="bb-img-wrap">
             <span class="bb-badge-top">Workshop</span>
-            <img src="event-latte-art.jpg" class="bb-img" alt="Latte Art & Espresso Skills">
+            <img src="images/event-latte-art.jpg" class="bb-img" alt="Latte Art & Espresso Skills">
           </div>
           <div class="bb-body">
-            <div class="bb-stars">★★★★★ <span>4.9 (24)</span></div>
+            <div class="bb-meta">Sat · 2:00 PM - 4:00 PM · Studio</div>
             <h3 class="bb-title">Latte Art &amp; Espresso Skills</h3>
-            <p class="bb-desc">Sat, 2:00 PM - 4:00 PM · Studio. Hands-on milk steaming, pouring patterns, and espresso dialing.</p>
-            <div class="bb-price-row">
-              <span class="bb-new">15,000 MMK</span>
-              <del class="bb-old">20,000 MMK</del>
-            </div>
-            <div class="bb-actions">
-              <div class="bb-qty">
-                <button type="button" class="qty-minus">-</button>
-                <span class="qty-val">1</span>
-                <button type="button" class="qty-plus">+</button>
-              </div>
-              <button type="button" class="btn bb-add flex-grow-1" data-name="Latte Art & Espresso Skills" data-price="15000">Add to Cart</button>
-            </div>
+            <p class="bb-desc">Hands-on milk steaming, pouring patterns, and espresso dialing.</p>
+            <button type="button" class="btn bb-add w-100" data-bs-toggle="modal" data-bs-target="#eventLatteModal">
+              Event Details &amp; Join
+            </button>
           </div>
         </article>
 
         <article class="bb-card">
           <div class="bb-img-wrap">
             <span class="bb-badge-top">Tasting</span>
-            <img src="event-cupping.jpg" class="bb-img" alt="Single-Origin Cupping Session">
+            <img src="images/event-cupping.jpg" class="bb-img" alt="Single-Origin Cupping Session">
           </div>
           <div class="bb-body">
-            <div class="bb-stars">★★★★★ <span>4.8 (19)</span></div>
+            <div class="bb-meta">Sun · 10:00 AM - 12:00 PM · Lab</div>
             <h3 class="bb-title">Single-Origin Cupping Session</h3>
-            <p class="bb-desc">Sun, 10:00 AM - 12:00 PM · Lab. Compare tasting notes across Shan Highland, Ethiopia, and Colombia.</p>
-            <div class="bb-price-row">
-              <span class="bb-new">12,000 MMK</span>
-              <del class="bb-old">15,000 MMK</del>
-            </div>
-            <div class="bb-actions">
-              <div class="bb-qty">
-                <button type="button" class="qty-minus">-</button>
-                <span class="qty-val">1</span>
-                <button type="button" class="qty-plus">+</button>
-              </div>
-              <button type="button" class="btn bb-add flex-grow-1" data-name="Single-Origin Cupping Session" data-price="12000">Add to Cart</button>
-            </div>
+            <p class="bb-desc">Compare tasting notes across Shan Highland, Ethiopia, and Colombia.</p>
+            <button type="button" class="btn bb-add w-100" data-bs-toggle="modal" data-bs-target="#eventCuppingModal">
+              Event Details &amp; Join
+            </button>
           </div>
         </article>
 
         <article class="bb-card">
           <div class="bb-img-wrap">
             <span class="bb-badge-top">Brewing</span>
-            <img src="event-brewing.jpg" class="bb-img" alt="Pour-Over & Manual Brewing">
+            <img src="images/event-brewing.jpg" class="bb-img" alt="Pour-Over & Manual Brewing">
           </div>
           <div class="bb-body">
-            <div class="bb-stars">★★★★☆ <span>4.7 (15)</span></div>
+            <div class="bb-meta">Wed · 5:00 PM - 6:30 PM · Studio</div>
             <h3 class="bb-title">Pour-Over &amp; Manual Brewing</h3>
-            <p class="bb-desc">Wed, 5:00 PM - 6:30 PM · Studio. Practice V60 extraction ratios, grind size, and temperature.</p>
-            <div class="bb-price-row">
-              <span class="bb-new">14,000 MMK</span>
-              <del class="bb-old">18,000 MMK</del>
-            </div>
-            <div class="bb-actions">
-              <div class="bb-qty">
-                <button type="button" class="qty-minus">-</button>
-                <span class="qty-val">1</span>
-                <button type="button" class="qty-plus">+</button>
-              </div>
-              <button type="button" class="btn bb-add flex-grow-1" data-name="Pour-Over & Manual Brewing" data-price="14000">Add to Cart</button>
-            </div>
+            <p class="bb-desc">Practice V60 extraction ratios, grind size, and temperature.</p>
+            <button type="button" class="btn bb-add w-100" data-bs-toggle="modal" data-bs-target="#eventBrewingModal">
+              Event Details &amp; Join
+            </button>
           </div>
         </article>
 
@@ -132,20 +100,140 @@
 
   </main>
 
-  <!-- Cart Offcanvas -->
-  <div class="offcanvas offcanvas-end bb-drawer" tabindex="-1" id="cart">
-    <div class="offcanvas-header border-bottom border-secondary-subtle">
-      <h5 class="offcanvas-title">Shopping Cart</h5>
-      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
-    </div>
-    <div class="offcanvas-body d-flex flex-column">
-      <div id="cartItems" class="flex-grow-1 overflow-auto"></div>
-      <div class="border-top border-secondary-subtle pt-3 mt-3">
-        <div class="d-flex justify-content-between mb-2">
-          <span>Total</span>
-          <strong class="text-warning" id="cartTotal">0 MMK</strong>
+  <!-- Event 1 Modal -->
+  <div class="modal fade" id="eventLatteModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-white border-bottom">
+          <div>
+            <h5 class="modal-title fw-bold mb-0">Latte Art &amp; Espresso Skills</h5>
+            <small class="text-muted">Sat · 2:00 PM - 4:00 PM · Studio</small>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
-        <button type="button" class="btn btn-warning w-100 fw-bold text-dark" id="checkoutBtn">Checkout</button>
+        <form action="#" method="post">
+          <div class="modal-body" style="background:#f4f6f8;">
+            <p class="small text-muted mb-3">
+              Learn milk steaming, micro-foam texture, pouring hearts &amp; tulips, and dialing in espresso shots.
+            </p>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Full Name</label>
+              <input type="text" class="form-control" name="name" required placeholder="Enter your name">
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Phone or Email</label>
+              <input type="text" class="form-control" name="contact" required placeholder="09xxxxxxxxx or email">
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Participants</label>
+              <select class="form-select" name="participants">
+                <option value="1" selected>1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+              </select>
+            </div>
+            <div class="mb-0">
+              <label class="form-label fw-semibold">Notes (Optional)</label>
+              <textarea class="form-control" rows="2" name="notes" placeholder="Any questions or notes"></textarea>
+            </div>
+          </div>
+          <div class="modal-footer bg-white border-top">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="submit" class="btn bb-add px-4">Join Event</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Event 2 Modal -->
+  <div class="modal fade" id="eventCuppingModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-white border-bottom">
+          <div>
+            <h5 class="modal-title fw-bold mb-0">Single-Origin Cupping Session</h5>
+            <small class="text-muted">Sun · 10:00 AM - 12:00 PM · Lab</small>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form action="#" method="post">
+          <div class="modal-body" style="background:#f4f6f8;">
+            <p class="small text-muted mb-3">
+              Guided sensory tasting comparing aroma, acidity, sweetness, and body across Shan Highland, Ethiopia, and Colombia.
+            </p>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Full Name</label>
+              <input type="text" class="form-control" name="name" required placeholder="Enter your name">
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Phone or Email</label>
+              <input type="text" class="form-control" name="contact" required placeholder="09xxxxxxxxx or email">
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Participants</label>
+              <select class="form-select" name="participants">
+                <option value="1" selected>1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+              </select>
+            </div>
+            <div class="mb-0">
+              <label class="form-label fw-semibold">Notes (Optional)</label>
+              <textarea class="form-control" rows="2" name="notes" placeholder="Any questions or notes"></textarea>
+            </div>
+          </div>
+          <div class="modal-footer bg-white border-top">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="submit" class="btn bb-add px-4">Join Event</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Event 3 Modal -->
+  <div class="modal fade" id="eventBrewingModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-white border-bottom">
+          <div>
+            <h5 class="modal-title fw-bold mb-0">Pour-Over &amp; Manual Brewing</h5>
+            <small class="text-muted">Wed · 5:00 PM - 6:30 PM · Studio</small>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form action="#" method="post">
+          <div class="modal-body" style="background:#f4f6f8;">
+            <p class="small text-muted mb-3">
+              Practice V60 pour timing, grind adjustments, water temperature control, and clean filter extraction.
+            </p>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Full Name</label>
+              <input type="text" class="form-control" name="name" required placeholder="Enter your name">
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Phone or Email</label>
+              <input type="text" class="form-control" name="contact" required placeholder="09xxxxxxxxx or email">
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Participants</label>
+              <select class="form-select" name="participants">
+                <option value="1" selected>1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+              </select>
+            </div>
+            <div class="mb-0">
+              <label class="form-label fw-semibold">Notes (Optional)</label>
+              <textarea class="form-control" rows="2" name="notes" placeholder="Any questions or notes"></textarea>
+            </div>
+          </div>
+          <div class="modal-footer bg-white border-top">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="submit" class="btn bb-add px-4">Join Event</button>
+          </div>
+        </form>
       </div>
     </div>
   </div>
@@ -155,26 +243,26 @@
     <div class="container">
       <div class="row g-4 pb-4 border-bottom border-secondary-subtle">
         <div class="col-md-4">
-          <h5 class="text-light fw-bold">Bean Boutique</h5>
-          <p class="small text-light-emphasis mb-0">Small-batch specialty roastery crafting rich daily brews and modern coffee rituals in Yangon.</p>
+          <h5 class="fw-bold">Bean Boutique</h5>
+          <p class="small mb-0">Small-batch specialty roastery crafting rich daily brews and modern coffee rituals in Yangon.</p>
         </div>
         <div class="col-md-4">
-          <h6 class="text-light fw-bold">Quick Navigation</h6>
+          <h6 class="fw-bold">Quick Navigation</h6>
           <div class="d-flex flex-column small">
             <a href="coffee.html">Coffee Selection</a>
-            <a href="equipment.html">Equipments</a>
-            <a href="event.html">Events</a>
-            <a href="offer.html">Offers</a>
+            <a href="equipments.html">Equipments</a>
+            <a href="events.html">Events</a>
+            <a href="offers.html">Offers</a>
           </div>
         </div>
         <div class="col-md-4">
-          <h6 class="text-light fw-bold">Get In Touch</h6>
-          <p class="small text-light-emphasis mb-1">No. 48, Inya Myaing, Yangon</p>
-          <p class="small text-light-emphasis mb-1">+95 9 450 882 190</p>
-          <p class="small text-light-emphasis mb-0">hello.beanboutique@gmail.com</p>
+          <h6 class="fw-bold">Get In Touch</h6>
+          <p class="small mb-1">No. 48, Inya Myaing, Yangon</p>
+          <p class="small mb-1">+95 9 450 882 190</p>
+          <p class="small mb-0">hello.beanboutique@gmail.com</p>
         </div>
       </div>
-      <div class="d-flex flex-column flex-sm-row justify-content-between small text-light-emphasis pt-3">
+      <div class="d-flex flex-column flex-sm-row justify-content-between small pt-3">
         <span>&copy; 2026 Bean Boutique Co., Ltd. All rights reserved.</span>
         <span>Roasted fresh daily &bull; Yangon, Myanmar</span>
       </div>
@@ -182,6 +270,5 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="selection.js"></script>
 </body>
 </html>
